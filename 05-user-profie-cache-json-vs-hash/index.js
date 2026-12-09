@@ -59,8 +59,9 @@ app.listen(3000,()=>
 {
     console.log("server is running on port http://localhost:3000");
 })
-
-
-
-
-
+// set- store single variable
+// hash- store object
+// hgetall- like getting entire object
+//hget- get single field from hash
+//hdel- delete single field from hash
+//hexists- check if field exists in hash
